@@ -1,12 +1,12 @@
 === TEST IN AVANTI (paper, nessun ordine reale) ===
 --- ETF: 50% SPY + 50% QQQ, ciascuno sopra SMA200 | partenza 2026-10-16 ---
-stato (ultima chiusura 2026-12-16): SPY IN CASSA, QQQ IN CASSA
-giorni: 42 | strategia -9.59% (calo max -10.9%, 8 operazioni) | acquista-e-tieni: SPY -8.79%, QQQ -9.98%
+stato (ultima chiusura 2026-12-17): SPY IN CASSA, QQQ IN CASSA
+giorni: 43 | strategia -9.59% (calo max -10.9%, 8 operazioni) | acquista-e-tieni: SPY -5.78%, QQQ -5.97%
 --- CRYPTO: 50% BTC + 50% ETH, ciascuno sopra SMA100 (costo 0,6%) | partenza 2026-10-16 ---
-stato (ultima chiusura 2026-12-16): BTC IN CASSA, ETH IN CASSA
-giorni: 61 | strategia -13.20% (calo max -14.9%, 8 operazioni) | acquista-e-tieni: BTC -46.03%, ETH -43.85%
+stato (ultima chiusura 2026-12-17): BTC IN CASSA, ETH IN CASSA
+giorni: 62 | strategia -13.20% (calo max -14.9%, 8 operazioni) | acquista-e-tieni: BTC -45.07%, ETH -40.68%
 --- CRYPTO: 50% BTC + 50% ETH, ciascuno sopra SMA50 (costo 0,6%) | partenza 2026-10-16 ---
-stato (ultima chiusura 2026-12-16): BTC IN CASSA, ETH IN CASSA
-giorni: 61 | strategia -0.70% (calo max -1.9%, 2 operazioni) | acquista-e-tieni: BTC -46.03%, ETH -43.85%
+stato (ultima chiusura 2026-12-17): BTC IN CASSA, ETH IN CASSA
+giorni: 62 | strategia -0.70% (calo max -1.9%, 2 operazioni) | acquista-e-tieni: BTC -45.07%, ETH -40.68%
 
 Nessun cambio di segnale dall'ultima esecuzione.
