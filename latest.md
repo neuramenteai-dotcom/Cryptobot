@@ -3,10 +3,10 @@
 stato (ultima chiusura 2026-12-18): SPY IN CASSA, QQQ IN CASSA
 giorni: 44 | strategia -9.59% (calo max -10.9%, 8 operazioni) | acquista-e-tieni: SPY -4.39%, QQQ -4.49%
 --- CRYPTO: 50% BTC + 50% ETH, ciascuno sopra SMA100 (costo 0,6%) | partenza 2026-10-16 ---
-stato (ultima chiusura 2026-12-19): BTC IN CASSA, ETH IN CASSA
-giorni: 64 | strategia -13.20% (calo max -14.9%, 8 operazioni) | acquista-e-tieni: BTC -42.28%, ETH -35.41%
+stato (ultima chiusura 2026-12-20): BTC IN CASSA, ETH IN CASSA
+giorni: 65 | strategia -13.20% (calo max -14.9%, 8 operazioni) | acquista-e-tieni: BTC -43.06%, ETH -36.35%
 --- CRYPTO: 50% BTC + 50% ETH, ciascuno sopra SMA50 (costo 0,6%) | partenza 2026-10-16 ---
-stato (ultima chiusura 2026-12-19): BTC IN CASSA, ETH IN CASSA
-giorni: 64 | strategia -0.70% (calo max -1.9%, 2 operazioni) | acquista-e-tieni: BTC -42.28%, ETH -35.41%
+stato (ultima chiusura 2026-12-20): BTC IN CASSA, ETH IN CASSA
+giorni: 65 | strategia -0.70% (calo max -1.9%, 2 operazioni) | acquista-e-tieni: BTC -43.06%, ETH -36.35%
 
 Nessun cambio di segnale dall'ultima esecuzione.
